@@ -1,0 +1,110 @@
+.mva_logo {
+    max-width: 750px;
+}
+
+.hero_layout {
+    margin-top: 150px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.info_wrapper {
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: start;
+}
+
+.h1 {
+    font-size: 56px;
+    color: #004895;
+    font-weight: 600;
+}
+
+.h3 {
+  color: #004895;
+  font-weight: 600;
+}
+
+.info {
+    color: #424242;
+}
+
+.gradient {
+    font-weight: bold;
+    background-image: linear-gradient(to right, #378df0, #ec4646);
+    color: transparent;
+    background: linear-gradient(25deg, rgba(55, 141, 240, 0.79) 26%, rgba(236, 70, 70, 0.67) 83%);
+  background-size: 400% 400%; /* Увеличиваем размер фона для анимации */
+  animation: gradientFlow 4s ease-in-out infinite;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 50% 100%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  75% {
+    background-position: 50% 0%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.hidden {
+  opacity: 0;
+  transition: all .5s ease-out;
+}
+
+.slideInLeft {
+  animation: slideInLeft .5s ease-out forwards;
+}
+
+.slideInRight {
+  animation: slideInRight .5s ease-out forwards;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Остальные ваши существующие стили остаются без изменений */
+
+@media screen and (max-width: 620px) {
+  .h1 {
+    font-size: 42px;
+  }
+  .hero_layout {
+    gap: 50px;
+  }
+}

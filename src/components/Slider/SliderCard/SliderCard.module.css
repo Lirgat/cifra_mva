@@ -1,0 +1,17 @@
+.qualify_span {
+    color: #333333; 
+    font-weight: 700;
+}
+
+.card {
+    transition: .2s;
+}
+    
+.card:hover {
+    transform: scale(1.02);
+    transition: .2s;
+}
+
+.card:not(:hover) {
+    transition: .2s;
+}

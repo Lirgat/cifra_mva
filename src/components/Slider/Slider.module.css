@@ -1,0 +1,36 @@
+.wrapper {
+  padding: 20px;
+}
+
+.h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.swiperContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding: 0 20px;
+}
+
+.swiperSlide {
+  display: flex!important;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.h2 {
+    font-weight: bold;
+    font-size: 38px;
+    color: #2d8ff7;
+}
+
+@media screen and (max-width: 620px) {
+  .h2 {
+    font-size: 30px;
+    text-align: center;
+  }
+}
